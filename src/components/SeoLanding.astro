@@ -10,9 +10,21 @@ interface Props { locale?: Locale; topic: Topic }
 const { locale = 'en', topic } = Astro.props;
 const text = copy[locale];
 const topics = {
-  'ai-engineer': { en: ['AI agent engineer', 'Production AI systems with clear ownership', 'I design and build AI agent workflows, retrieval-backed features and evaluation-aware product systems that have a job beyond a demo.'], uk: ['AI-інженер', 'Production AI-системи з чіткою відповідальністю', 'Проєктую та створюю агентні сценарії, retrieval-функції й продуктові AI-системи, які мають конкретну задачу, а не лише демо.'], ru: ['AI-инженер', 'Production AI-системы с понятной ответственностью', 'Проектирую и создаю агентные сценарии, retrieval-функции и продуктовые AI-системы с конкретной задачей, а не только демо.'] },
-  'full-stack-engineer': { en: ['Full-Stack Product Engineer', 'One owner across the product boundary', 'I build web products end to end: interface, backend, integrations, payments, deployment and the operational details that make the release real.'], uk: ['Full-Stack Product Engineer', 'Один відповідальний за межі продукту', 'Створюю веб-продукти end to end: інтерфейс, backend, інтеграції, платежі, deployment та операційні деталі реального релізу.'], ru: ['Full-Stack Product Engineer', 'Один ответственный за границу продукта', 'Создаю веб-продукты end to end: интерфейс, backend, интеграции, платежи, deployment и операционные детали настоящего релиза.'] },
-  'product-engineer': { en: ['Product Engineer', 'Product judgment carried through to production', 'I connect product decisions, interface design and engineering delivery so small teams can move from ambiguity to evidence instead of accumulating disconnected work.'], uk: ['Product Engineer', 'Продуктові рішення, доведені до production', 'Поєдную продуктові рішення, дизайн інтерфейсу та інженерний delivery, щоб малі команди рухалися від невизначеності до доказів.'], ru: ['Product Engineer', 'Продуктовые решения, доведённые до production', 'Соединяю продуктовые решения, дизайн интерфейса и инженерный delivery, чтобы небольшие команды двигались от неопределённости к доказательствам.'] },
+  'ai-engineer': {
+    en: ['AI Engineer', 'AI agents and RAG in production', 'I build AI agents, connect language models to relevant data through retrieval-augmented generation (RAG), and monitor quality and cost in production.'],
+    uk: ['AI-інженер', 'AI-агенти й RAG у застосунках', 'Створюю AI-агентів, підключаю мовні моделі до джерел даних через RAG і відстежую якість відповідей та витрати.'],
+    ru: ['AI-инженер', 'AI-агенты и RAG в приложениях', 'Создаю AI-агентов, подключаю языковые модели к источникам данных через RAG и отслеживаю качество ответов и расходы.'],
+  },
+  'full-stack-engineer': {
+    en: ['Full-Stack Engineer', 'Full-stack development', 'I build web, mobile and desktop apps. My work covers interfaces, backends, payments, integrations, testing and deployment.'],
+    uk: ['Full-stack розробник', 'Full-stack розробка', 'Створюю веб-, мобільні й десктопні застосунки. Працюю з інтерфейсами, бекендом, платежами, інтеграціями, тестами й розгортанням.'],
+    ru: ['Full-stack разработчик', 'Full-stack разработка', 'Создаю веб-, мобильные и десктопные приложения. Работаю с интерфейсами, бэкендом, платежами, интеграциями, тестами и развёртыванием.'],
+  },
+  'product-engineer': {
+    en: ['Product Engineer', 'Product engineering from idea to launch', 'I define what to build, design the interface and ship the first release. I do this for my own products and with founders and small teams.'],
+    uk: ['Розробник продуктів', 'Від ідеї до запуску продукту', 'Визначаю, що варто створити, проєктую інтерфейс і випускаю першу версію. Так працюю над власними продуктами й разом із засновниками та малими командами.'],
+    ru: ['Разработчик продуктов', 'От идеи до запуска продукта', 'Определяю, что стоит создать, проектирую интерфейс и выпускаю первую версию. Так работаю над своими продуктами и вместе с основателями и небольшими командами.'],
+  },
 } as const;
 const item = topics[topic][locale];
 const title = `${item[0]} — Valentyn Yakovliev`;

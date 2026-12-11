@@ -25,26 +25,59 @@ const same = (text: string): Localized => ({ en: text, uk: text, ru: text });
 
 export const soloProductsCopy: Readonly<Record<Locale, { index: string; title: string; intro: string; caseLabel: string }>> = {
   en: {
-    index: 'Live now — solo products',
-    title: 'Built and shipped alone.',
-    intro: 'Three live consumer products where I am the whole team: product decisions, design, web and mobile engineering, subscriptions, store releases and the marketing site.',
+    index: 'Portfolio',
+    title: 'Products I build.',
+    intro: 'I design, build and release my own products. Mirage Browser is my current focus, alongside apps I’ve already shipped on the web and in app stores.',
     caseLabel: 'Case',
   },
   uk: {
-    index: 'Вже працюють — соло-продукти',
-    title: 'Зроблено й запущено самотужки.',
-    intro: 'Три живі споживчі продукти, де вся команда — це я: продуктові рішення, дизайн, веб- і мобільна розробка, підписки, релізи в сторах і маркетинговий сайт.',
+    index: 'Портфоліо',
+    title: 'Мої продукти.',
+    intro: 'Я самостійно проєктую, розробляю та випускаю власні продукти. Зараз зосереджений на Mirage Browser. Інші мої застосунки вже доступні у вебі й магазинах застосунків.',
     caseLabel: 'Кейс',
   },
   ru: {
-    index: 'Уже работают — соло-продукты',
-    title: 'Сделано и запущено в одиночку.',
-    intro: 'Три живых потребительских продукта, где вся команда — это я: продуктовые решения, дизайн, веб- и мобильная разработка, подписки, релизы в сторах и маркетинговый сайт.',
+    index: 'Портфолио',
+    title: 'Мои продукты.',
+    intro: 'Я сам проектирую, разрабатываю и выпускаю свои продукты. Сейчас мой главный проект — Mirage Browser. Другие мои приложения уже доступны в вебе и магазинах приложений.',
     caseLabel: 'Кейс',
   },
 };
 
 export const soloProducts: readonly SoloProduct[] = [
+  {
+    id: 'mirage-browser',
+    name: 'Mirage Browser',
+    kind: {
+      en: 'Desktop browser with isolated profiles',
+      uk: 'Десктопний браузер з ізольованими профілями',
+      ru: 'Десктопный браузер с изолированными профилями',
+    },
+    statuses: [
+      { label: { en: 'Current focus', uk: 'Головний проєкт', ru: 'Главный проект' }, live: false },
+      { label: { en: 'Pre-release', uk: 'До релізу', ru: 'До релиза' }, live: false },
+    ],
+    points: [
+      {
+        en: 'Keep browser sessions separate when testing a site or working across client projects. Each profile has its own cookies and settings.',
+        uk: 'Окремі сесії для тестування сайтів і роботи з різними клієнтськими проєктами. Кожен профіль має власні файли cookie й налаштування.',
+        ru: 'Отдельные сессии для тестирования сайтов и работы с разными клиентскими проектами. У каждого профиля свои файлы cookie и настройки.',
+      },
+      {
+        en: 'Profiles work offline. I’m building optional end-to-end encrypted sync so teams can share profiles securely.',
+        uk: 'Профілі працюють офлайн. Розробляю опційну синхронізацію з наскрізним шифруванням, щоб команди могли безпечно ділитися профілями.',
+        ru: 'Профили работают офлайн. Разрабатываю синхронизацию со сквозным шифрованием, чтобы команды могли безопасно делиться профилями.',
+      },
+      {
+        en: 'The app already runs locally. I’m developing it for macOS and Linux, and the public release is still ahead.',
+        uk: 'Застосунок уже працює локально. Розробляю його для macOS і Linux, публічний реліз ще попереду.',
+        ru: 'Приложение уже работает локально. Разрабатываю его для macOS и Linux, публичный релиз ещё впереди.',
+      },
+    ],
+    links: [
+      { label: 'mirage-browser.app', href: 'https://mirage-browser.app/' },
+    ],
+  },
   {
     id: 'soulwise',
     name: 'Soulwise',

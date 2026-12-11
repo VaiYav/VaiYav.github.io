@@ -1,6 +1,6 @@
 # Valentyn Yakovliev
 
-> Product Engineer and AI Systems Builder. Valentyn helps founders and small teams turn unclear product opportunities into working systems through product strategy, design and engineering.
+> Valentyn Yakovliev is an independent full-stack product engineer. He designs, builds and releases his own web, mobile and desktop apps and develops AI systems for production.
 
 ## Canonical pages
 
@@ -13,6 +13,13 @@
 - [Creative resume](https://vaiyav.online/2000/resume-2000.html)
 - [Editorial index](https://vaiyav.online/blog/)
 - [Legal information](https://vaiyav.online/legal/)
+
+## Independent products
+
+- [Mirage Browser](https://vaiyav.online/#mirage-browser): Valentyn’s current focus, a desktop browser with isolated profiles for testing sites and working across client projects. A working local build exists. Public release is pending. [Project site](https://mirage-browser.app/)
+- [Soulwise](https://vaiyav.online/#soulwise): Android app for mood and cycle check-ins with an AI companion.
+- [Owlark](https://vaiyav.online/#owlark): iOS and web app that maps daily energy and sleep rhythms without a wearable.
+- [Lunarbor](https://vaiyav.online/#lunarbor): Android journal that grows a virtual garden from daily mood, habit and cycle check-ins.
 
 ## Legal entity
 

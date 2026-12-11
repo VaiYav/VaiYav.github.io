@@ -13,7 +13,7 @@ const caseNumber = (index: number) => String(index + 1).padStart(2, '0');
   </div>
   <div class="solo-grid">
     {soloProducts.map((product, index) => (
-      <article class="solo-card" data-reveal>
+      <article class="solo-card" id={product.id} data-reveal>
         <header class="solo-head">
           <p class="solo-no">{text.caseLabel} {caseNumber(index)}</p>
           <h3>{product.name}</h3>

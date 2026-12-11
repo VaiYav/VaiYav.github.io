@@ -33,8 +33,8 @@ export const rooms: Readonly<Record<RoomId, RoomContent>> = {
 /* Facts and wording come from resume-recruiter/resume-recruiter.md. */
 export const gameObjects: readonly GameObjectContent[] = [
   {
-    id: 'desk-soulwise', room: 'office', title: 'Soulwise · 2025 – Present',
-    body: 'Founder and solo product engineer of my own AI-powered consumer platform with 10k+ users. I built its AI features on OpenAI, Claude and Gemini with vector search, shipped native iOS and Android apps from one codebase, and made the app 36% faster to load.',
+    id: 'desk-soulwise', room: 'office', title: 'Independent developer · 2025 – Present',
+    body: 'I design and build my own web, mobile and desktop products. I handle the interface, backend, AI integrations and release, then improve each product based on how people use it.',
   },
   {
     id: 'desk-oboard', room: 'office', title: 'Oboard · 2022 – 2025',
@@ -73,9 +73,10 @@ export const gameObjects: readonly GameObjectContent[] = [
     body: 'AI features connected to OpenAI, Claude and Gemini, with a Qdrant vector-search layer so answers come from real data, plus multi-provider fallback and cost control.',
   },
   {
-    id: 'arcade-saas', room: 'lounge', title: 'Solo products',
-    body: 'Three live consumer products where I am the whole team: Soulwise (an AI cycle and wellness app, 5K+ downloads on Google Play), Owlark (energy and sleep rhythm, live on iOS and the web) and Lunarbor (a mood, habit and cycle journal, live on Android).',
+    id: 'arcade-saas', room: 'lounge', title: 'Independent products',
+    body: 'My current focus is Mirage Browser, a desktop browser for managing isolated profiles. A local build is working and the public launch is ahead. I also built Soulwise for cycle tracking, Owlark for sleep and energy, and Lunarbor for mood and habit journaling.',
     links: [
+      { label: 'Mirage Browser', href: 'https://mirage-browser.app/' },
       { label: 'Soulwise', href: 'https://play.google.com/store/apps/details?id=org.yakovliev.myzodiacai' },
       { label: 'Owlark', href: 'https://owlark.app/' },
       { label: 'Lunarbor', href: 'https://lunarbor.app/' },

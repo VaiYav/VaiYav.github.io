@@ -7,7 +7,11 @@ test.describe('résumé game on the home page', () => {
     await expect(section.getByRole('heading', { name: 'Interactive résumé: Neon HQ' })).toHaveCount(1);
     await expect(section.getByText('Walk through the work.')).toHaveCount(0);
     await expect(section.locator('[data-object]')).toHaveCount(18);
-    await expect(section.locator('.game-text').getByText('Soulwise · 2025 – Present')).toBeVisible();
+    const text = section.locator('.game-text');
+    await expect(text.getByText('Independent developer · 2025 – Present')).toBeVisible();
+    const products = text.locator('[data-object="arcade-saas"]');
+    await expect(products.getByRole('link').first()).toHaveText('Mirage Browser');
+    await expect(products.getByRole('link').first()).toHaveAttribute('href', 'https://mirage-browser.app/');
   });
 
   test('starts the canvas on Start, paints it and moves focus to the stage', async ({ page }) => {
